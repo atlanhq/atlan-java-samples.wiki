@@ -11,7 +11,7 @@ Each relies on an input spreadsheet that has certain columns pre-defined. The na
 
 In all cases, these columns names must be the _second_ row of the spreadsheet. The first row is ignored, and can therefore be used to give any groupings or instructions to users you want _above_ the fixed set of column names.
 
-You can find the template, with some example values pre-populated, at the root of the repository in [atlan-documentation-template.xlsx](https://github.com/atlanhq/atlan-java-samples/blob/main/atlan-documentation-template.xlsx)
+You can find the template, with some example values pre-populated, at the root of the repository in [atlan-documentation-template.xlsx](https://github.com/atlanhq/atlan-java-samples/blob/main/atlan-documentation-template.xlsx), or online in [Google Sheets](https://docs.google.com/spreadsheets/d/1dXctObINfZY9NEOeKKzNqvMyD9cdRc2bXHKZBcCnzXc/edit?usp=sharing).
 
 Each of the loaders shares a general set of columns as follows, which apply to all assets in Atlan:
 
