@@ -1,13 +1,17 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 <!-- Copyright 2023 Atlan Pte. Ltd. -->
 
-# Atlan Java Samples — Loaders
+This package provides examples to ingest metadata into Atlan, each in an idempotent manner:
 
-This package provides examples to ingest metadata into Atlan, each in an idempotent manner.
+- [[TabularAssetLoader|TabularAssetLoader]] updates (or creates, if it does not exist) metadata about tabular assets: databases, schemas, tables, and columns.
+- [[ObjectStoreAssetLoader|ObjectStoreAssetLoader]] updates (or creates, if it does not exist) metadata about object store assets: accounts, buckets, and objects.
+- [[LineageLoader|LineageLoader]] updates (or creates, if they do not exist) lineage: processes that can have one or more inputs and produce one or more outputs.
 
 Each relies on an input spreadsheet that has certain columns pre-defined. The name of these columns is the critical piece to use, their order in the spreadsheet is irrelevant.
 
 In all cases, these columns names must be the _second_ row of the spreadsheet. The first row is ignored, and can therefore be used to give any groupings or instructions to users you want _above_ the fixed set of column names.
+
+You can find the template, with some example values pre-populated, at the root of the repository in [atlan-documentation-template.xlsx](https://github.com/atlanhq/atlan-java-samples/blob/main/atlan-documentation-template.xlsx)
 
 Each of the loaders shares a general set of columns as follows, which apply to all assets in Atlan:
 

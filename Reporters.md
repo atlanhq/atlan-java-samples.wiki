@@ -1,7 +1,9 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
 <!-- Copyright 2023 Atlan Pte. Ltd. -->
 
-This package provides examples to extract metadata from Atlan.
+This package provides examples to extract metadata from Atlan:
+
+- [[EnrichmentReporter|EnrichmentReporter]] extracts metadata about assets and their enrichment
 
 These can be run:
 
