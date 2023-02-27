@@ -4,6 +4,7 @@
 This package provides examples to extract metadata from Atlan:
 
 - [[EnrichmentReporter|EnrichmentReporter]] extracts metadata about assets and their enrichment
+- [[SlackDiscussionReporter|SlackDiscussionReporter]] extracts counts of the Slack discussions linked to each asset in Atlan
 
 These can be run:
 
