@@ -8,7 +8,7 @@ This package provides examples to ingest metadata into Atlan, each in an idempot
 - [[OpenAPISpecLoader|OpenAPISpecLoader]] updates (or creates, if it does not exist) metadata about API assets — specs and paths — from an OpenAPI JSON specification. (Note that unlike the other loaders, this does not use a spreadsheet but the OpenAPI JSON specification directly.)
 - [[LineageLoader|LineageLoader]] updates (or creates, if they do not exist) lineage: processes that can have one or more inputs and produce one or more outputs.
 
-Most rely on an input spreadsheet that has certain columns pre-defined. The name of these columns is the critical piece to use, their order in the spreadsheet is irrelevant.
+Most rely on an input spreadsheet that has certain columns predefined. The name of these columns is the critical piece to use, their order in the spreadsheet is irrelevant.
 
 In all cases, these columns names must be the _second_ row of the spreadsheet. The first row is ignored, and can therefore be used to give any groupings or instructions to users you want _above_ the fixed set of column names.
 
@@ -52,7 +52,7 @@ By default, the loader looks at environment variables for the API token and URL 
 
 ## File to load
 
-- For the Excel-based loaders, the spreadsheet will be read from the directory where the loader is run, and msut have the name `metadata-assets.xlsx`.
+- For the Excel-based loaders, the spreadsheet will be read from the directory where the loader is run, and must have the name `atlan-documentation-template.xlsx` (unless you specify a different filename to use in the environment variable `FILENAME`).
 - For the OpenAPISpecLoader, your local machine must have network access to the URL where the JSON specification is hosted, as well as your Atlan tenant.
 
 ## Logging
