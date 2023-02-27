@@ -7,3 +7,4 @@
 	- [[LineageLoader|LineageLoader]]
 - [[Reporters|Reporters]]
 	- [[EnrichmentReporter]]
+	- [[SlackDiscussionReporter]]
