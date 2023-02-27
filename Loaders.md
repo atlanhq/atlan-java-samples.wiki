@@ -37,6 +37,32 @@ Finally, any cell that expects a boolean value can be provided any of the follow
 - `YES`
 - `TRUE`
 
+# Configuring the loaders to run locally
+
+You can run the loaders locally on any machine with network access to your Atlan tenant.
+
+When run in this mode, the loaders will read the input Excel files locally on the machine running the loader. (Or in the case of access network resources, like the OpenAPISpecLoader, your local machine will do all of the network calls.)
+
+## API token and URL
+
+By default, the loader looks at environment variables for the API token and URL to run against:
+
+- `ATLAN_API_KEY` for the API token
+- `ATLAN_BASE_URL` for the URL of the Atlan tenant
+
+## File to load
+
+- For the Excel-based loaders, the spreadsheet will be read from the directory where the loader is run, and msut have the name `metadata-assets.xlsx`.
+- For the OpenAPISpecLoader, your local machine must have network access to the URL where the JSON specification is hosted, as well as your Atlan tenant.
+
+## Logging
+
+By default, only messages at `INFO` and above will be logged (to the console). You can change this level
+by modifying the `main/resources/logback.xml` to give:
+
+- more detail (`DEBUG` will log every API request and response, including their full payloads)
+- less detail (`WARN` will only print warnings and errors, `ERROR` only errors).
+
 ----
 License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/),
 Copyright 2023 Atlan Pte. Ltd.
