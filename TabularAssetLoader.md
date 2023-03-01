@@ -1,6 +1,8 @@
 
 Updates (or creates, if it does not exist) metadata about tabular assets: databases, schemas, tables, and columns.
 
+By default, unless overridden through the `FILENAME` environment variable, the loader will try to read from a file named `atlan-documentation-template.xlsx` in the directory in which it is run.
+
 Expects a sheet in the Excel workbook named `Tablular Assets`, with the following header columns (row 2):
 
 - Connector: name of the connector (must be a valid Atlan connector type)

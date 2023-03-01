@@ -3,6 +3,7 @@
 
 This package provides examples to ingest metadata into Atlan, each in an idempotent manner:
 
+- [[EnrichmentLoader|EnrichmentLoader]] updates (or creates, if it does not exist) metadata about all assets, as extracted by the [[EnrichmentReporter|EnrichmentReporter]].
 - [[TabularAssetLoader|TabularAssetLoader]] updates (or creates, if it does not exist) metadata about tabular assets: databases, schemas, tables, and columns.
 - [[ObjectStoreAssetLoader|ObjectStoreAssetLoader]] updates (or creates, if it does not exist) metadata about object store assets: accounts, buckets, and objects.
 - [[OpenAPISpecLoader|OpenAPISpecLoader]] updates (or creates, if it does not exist) metadata about API assets — specs and paths — from an OpenAPI JSON specification. (Note that unlike the other loaders, this does not use a spreadsheet but the OpenAPI JSON specification directly.)
@@ -52,7 +53,7 @@ By default, the loader looks at environment variables for the API token and URL 
 
 ## File to load
 
-- For the Excel-based loaders, the spreadsheet will be read from the directory where the loader is run, and must have the name `atlan-documentation-template.xlsx` (unless you specify a different filename to use in the environment variable `FILENAME`).
+- For the Excel-based loaders, the spreadsheet will be read from the directory where the loader is run. The filename can be given through the `FILENAME` environment variable, but each loader also has a default (see each loader for its default).
 - For the OpenAPISpecLoader, your local machine must have network access to the URL where the JSON specification is hosted, as well as your Atlan tenant.
 
 ## Logging

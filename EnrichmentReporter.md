@@ -44,3 +44,5 @@ To use this reporter as an AWS Lambda function, you can configure the following 
 - `FILE_PREFIX` defines what the Excel file's name will start with.
 - `REGION` defines the AWS region of the S3 bucket where you want to write the Excel file output.
 - `BUCKET` defines the S3 bucket where you want the reporter to store the Excel file output. (Note that there is no default value for this, so this **must** be sent for the utility to run via a Lambda function and produce consumable output — if blank (default) the reporter produces a local Excel file.)
+
+Note: the details extracted by this reporter can also be loaded back into Atlan from the same spreadsheet using the [[EnrichmentLoader|EnrichmentLoader]].

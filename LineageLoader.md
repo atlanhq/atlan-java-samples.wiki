@@ -1,6 +1,8 @@
 
 Updates (or creates, if they do not exist) lineage: processes that can have one or more inputs and produce one or more outputs.
 
+By default, unless overridden through the `FILENAME` environment variable, the loader will try to read from a file named `atlan-documentation-template.xlsx` in the directory in which it is run.
+
 Expects a sheet in the Excel workbook named `Lineage`, with the following header columns (row 2):
 
 - Connector (s): name of the connector for the source asset (must be a valid Atlan connector type)
