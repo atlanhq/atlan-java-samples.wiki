@@ -3,10 +3,7 @@ Updates (or creates, if it does not exist) metadata about all assets in Atlan: g
 
 This uses the same Excel workbook extracted by the [[EnrichmentReporter|EnrichmentReporter]], composed of 4 sheets:
 
-- `Glossary enrichment` containing details of all glossaries, specifically:
-
-	- `Glossary Name`: the name of the glossary. This uniquely identifies a glossary, so if changed you will create a new glossary rather than updating an existing one.
-
+- `Glossary enrichment` containing details of all glossaries
 - `Category enrichment` containing details of all categories
 - `Term enrichment` containing details of all terms
 - `Asset enrichment` containing details of all other assets
