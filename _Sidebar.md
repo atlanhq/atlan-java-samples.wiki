@@ -3,10 +3,8 @@
 
 - [[Loaders|Loaders]]
 	- [[EnrichmentLoader|EnrichmentLoader]]
-	- [[TabularAssetLoader|TabularAssetLoader]]
-	- [[ObjectStoreAssetLoader|ObjectStoreAssetLoader]]
+	- [[DocumentationTemplateLoader|DocumentationTemplateLoader]]
 	- [[OpenAPISpecLoader|OpenAPISpecLoader]]
-	- [[LineageLoader|LineageLoader]]
 - [[Reporters|Reporters]]
 	- [[EnrichmentReporter]]
 	- [[SlackDiscussionReporter]]
