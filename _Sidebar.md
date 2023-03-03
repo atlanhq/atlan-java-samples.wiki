@@ -10,4 +10,4 @@
 - [[Reporters|Reporters]]
 	- [[EnrichmentReporter]]
 	- [[SlackDiscussionReporter]]
-        - [[UserReporter]]
+	- [[UserReporter]]
