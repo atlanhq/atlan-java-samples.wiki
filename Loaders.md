@@ -4,10 +4,8 @@
 This package provides examples to ingest metadata into Atlan, each in an idempotent manner:
 
 - [[EnrichmentLoader|EnrichmentLoader]] updates (or creates, if it does not exist) metadata about all assets, as extracted by the [[EnrichmentReporter|EnrichmentReporter]].
-- [[TabularAssetLoader|TabularAssetLoader]] updates (or creates, if it does not exist) metadata about tabular assets: databases, schemas, tables, and columns.
-- [[ObjectStoreAssetLoader|ObjectStoreAssetLoader]] updates (or creates, if it does not exist) metadata about object store assets: accounts, buckets, and objects.
+- [[DocumentationTemplateLoader|DocumentationTemplateLoader]] updates (or creates, if it does not exist) metadata about tabular assets (databases, schemas, tables, columns), object store assets (accounts, buckets, objects), and the lineage between them.
 - [[OpenAPISpecLoader|OpenAPISpecLoader]] updates (or creates, if it does not exist) metadata about API assets — specs and paths — from an OpenAPI JSON specification. (Note that unlike the other loaders, this does not use a spreadsheet but the OpenAPI JSON specification directly.)
-- [[LineageLoader|LineageLoader]] updates (or creates, if they do not exist) lineage: processes that can have one or more inputs and produce one or more outputs.
 
 Most rely on an input spreadsheet that has certain columns predefined. The name of these columns is the critical piece to use, their order in the spreadsheet is irrelevant.
 
