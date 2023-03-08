@@ -22,6 +22,10 @@ The following fields are common to all sheets:
 - `Announcement Title`: is a subject line for the announcement.
 - `Announcement Message`: is a more detailed message to associate with the announcement.
 - `README`: is content to use for the README of the asset. This should be written as HTML code.
+- Unique columns for each possible custom metadata property in your tenant. These are each named depending on the custom metadata available in your environment, following the convention `<CustomMetadataName>|<PropertyName>`. The values for these columns should match the type of the custom metadata:
+	- Dates should be entered as a unix-style epoch, in milliseconds
+	- Boolean values can be entered as `true`, `yes`, or `x` for truthful values, and all others for false values
+	- Properties that allow multiple values should have their values separated by the configured delimiter
 
 And these are unique to each sheet:
 
@@ -47,3 +51,19 @@ And these are unique to each sheet:
 		- `Classifies`: a comma-separated list of the terms this term classifies.
 
 All other fields (the various created / updated maintenance details) are ignored, as they are managed by Atlan itself and cannot be overridden. (This is to ensure the validity of auditing details.)
+
+You can configure the following options for this loader as environment variables (default values are shown, in case you leave any out):
+
+```json
+{
+  "FILENAME": "atlan-enrichment.xlsx",
+  "DELIMITER": ",",
+  "REPLACE_CLASSIFICATIONS": "false",
+  "REPLACE_CUSTOM_METADATA": "false"
+}
+```
+
+- `FILENAME` defines the filename the loader will use as its input
+- `DELIMITER` defines the character to use to separate values in multi-valued cells (like assigned terms, classifications). If you anticipate the default comma (`,`) to appear in any of these multi-valued objects' values, you should change this to some other character. (Of course, if you're loading a file extracted by the [[EnrichmentReporter|EnrichmentReporter]] you should use the same delimiter used by the export!)
+- `REPLACE_CLASSIFICATIONS` specifies how to handle the classifications provided in the input file. By default (false), the loader will only _append_ any classifications listed against each asset (will not overwrite or remove any classifications that might already exist on the assets in Atlan). If set to true, the loader will instead ensure the set of classifications on the asset match what is in the input file — overwriting any that might exist in Atlan on that asset already (though note this only applies to _direct_ classifications — propagated classifications will remain regardless).
+- `REPLACE_CUSTOM_METADATA` specifies how to handle the custom metadata values provided in the input file. By default (false), the loader will only attempt to update the specific custom metadata values listed against each asset (will not overwrite or remove any blank values, where these might already be populated on the assets in Atlan). If set to true, the loader will instead ensure the custom metadata on the asset matches what is in the input file — overwriting and removing any values that might exist in Atlan when those values are blank in the input file.
