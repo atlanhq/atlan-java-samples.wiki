@@ -54,13 +54,11 @@ All other fields (the various created / updated maintenance details) are ignored
 
 You can configure the following options for this loader as environment variables (default values are shown, in case you leave any out):
 
-```json
-{
-  "FILENAME": "atlan-enrichment.xlsx",
-  "DELIMITER": ",",
-  "REPLACE_CLASSIFICATIONS": "false",
-  "REPLACE_CUSTOM_METADATA": "false"
-}
+```text
+FILENAME="atlan-enrichment.xlsx"
+DELIMITER=","
+REPLACE_CLASSIFICATIONS=false
+REPLACE_CUSTOM_METADATA=false
 ```
 
 - `FILENAME` defines the filename the loader will use as its input
