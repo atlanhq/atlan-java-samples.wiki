@@ -42,6 +42,18 @@ You can run the loaders locally on any machine with network access to your Atlan
 
 When run in this mode, the loaders will read the input Excel files locally on the machine running the loader. (Or in the case of access network resources, like the OpenAPISpecLoader, your local machine will do all of the network calls.)
 
+A Gradle task is defined for each loader (using the name of the loader), so the easiest way to run them is from the command-line:
+
+```shell
+$ ./gradlew EnrichmentLoader
+```
+
+So if you want to change any of the settings, you can simply prepend the command with the environment variables:
+
+```shell
+$ FILENAME="my-own-filename.xlsx" ./gradlew EnrichmentLoader
+```
+
 ## API token and URL
 
 By default, the loader looks at environment variables for the API token and URL to run against:

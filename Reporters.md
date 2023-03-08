@@ -65,6 +65,18 @@ You can also run the reporters locally on any machine with network access to you
 When run in this mode, the reporters will write the output Excel files locally on the machine running
 the reporter.
 
+A Gradle task is defined for each reporter (using the name of the reporter), so the easiest way to run them is from the command-line:
+
+```shell
+$ ./gradlew EnrichmentReporter
+```
+
+So if you want to change any of the settings, you can simply prepend the command with the environment variables:
+
+```shell
+$ FILE_PREFIX="my-own-prefix" ./gradlew EnrichmentReporter
+```
+
 ## API token and URL
 
 By default, the reporter looks at environment variables for the API token and URL to run against:
